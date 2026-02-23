@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>creation compte etudiant</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4f2f2;
+        }
+        .container{
+            width: 720%;
+            margin: 30px auto;
+            background-color: white;
+            border: 1px solid;
+            border-radius: 5px;
+            padding: 20px;
+            box-shadow:0 0 10px rgba(0,0,0,.1);
+        }
+        h2{
+            text-align: center;
+            background-color: #eee;
+            padding: 10px;
+             margin-top: -20px -20px 20px -20px;
+        }
+        /*textes rouge en gras*/
+        .rules{
+            color: red;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        /*section encadree*/
+        .section-box{
+            border: 1px solid#ccc;
+            padding:20px;
+            border-radius: 5px;
+        }
+
+        .form-row{
+            display: flex ;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+        .form-row label{
+            width: 250px;
+            font-weight: normal;/*pas en gras*/
+        }
+        .form-row input,
+        .form-row select{
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        /*ligne captcha identique image*/
+        .captcha-line{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 250px;
+            padding-left: 5px;/*alignement exact*/
+            margin-top: 10px;
+        }
+        .regen-btn{
+            background-color: #5bc0de;
+            border: none;
+            color: white;
+            padding: 8px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-right: 20px;
+        }
+        .captcha-img{
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 5px;
+            background: #eaeaea;
+            padding: 10px 25px;
+            text-decoration: line-through;
+            user-select: none;
+        }
+        .actions{
+            text-align: center;
+            margin-top: 25px;
+        }
+        .btn{
+            padding: 10px 25px;
+            border: none;
+            border-radius: 4px;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 10px;
+        }
+        .btn-valid{background: #5cb85c;}
+        .btn-annuler{background: #b82621;}
+    
+    </style>
+</head>
+<body>
+    <div class="container"><h2>creation de votre compte d'acces</h2><div class="rules">
+        .Tous les champs sont obligatoires<br>
+        .Le mot de passe doit contenir 8 caracteres minimum avec un melange de chiffres et de lettres.
+    </div>
+        
+        
+    </div>
+    <form>
+        <div class="section-box">
+            <div class="form-row"><label>type d'idantifiant:</label>
+         <select>
+            <option> selectionnez le type d'idantifiant</option>
+            <option>passport</option>
+            
+         </select>
+            </div>
+        </div>
+        <div class="form-row"><label>votre identifiant:</label><input type="text" placeholder="votre identifiant"></div>
+        <div class="form-row"><label>nom:</label><input type="text" placeholder="nom de famille"></div>
+        <div class="form-row"><label>prenom:</label><input type="text"placeholder="prenoms"></div>
+        <div class="form-row"><label>mot de passe:</label><input type="password" placeholder="creer un mot de passe pour la connection"></div>
+        <div class="form-row"><label>confirmation du mot de passe:</label><input type="password" placeholder="confirmer votre mot de passe"></div>
+            <div class="form-row"><label>E-mail personnel</label>
+            <input type="email" placeholder="E-mail personnel"></div>
+            <!--bouton+image(identique image)-->
+            <div class="captcha-line"><button type="button"class="regen-btn">regenerer</button>
+            <div class="captcha-img">XGGW</div>
+            </div>
+            <div class="actions"><button class="btn btn-valid">valider</button>
+            <button class=" btn-annuler">annuler</button></div>
+
+
+    </form>
+    
+</body>
+</html>

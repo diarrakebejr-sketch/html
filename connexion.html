@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulaire ucad</title>
+    <link rel="stylesheet" href="https:cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.ccs">
+    <style>
+       * {
+            box-sizing:border-box
+        }
+        body{
+            margin:0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f5f5;
+        }
+        .container{
+            width: 600px;
+            margin: 50px auto;
+            background-color: #ffffff;
+            border-radius: 5px;
+            box-shadow:0 0 10px rgba(0,0,0,0.15);
+            padding-bottom: 20px;
+        }
+        .header{
+            background: #e6e6e6;
+            text-align: center;
+            padding: 18px;
+            font-size: 22px;
+            font-weight: bold;
+            border-radius: 5px 5px 0 0;
+        }
+        .info{
+            background: #d9edf7;
+            color:#31708f;
+            padding:15px;
+            margin: 20px;
+            border-radius: 5px;
+            font-size:14px;
+        }
+        .form-group{
+            display: flex;
+            align-items: center;
+            margin: 15px 20px;
+            border: 1px solid#ccc;
+            border-radius: 4px;
+            transition: 0,3s;
+        }
+        .form-group i{
+            width: 48px;
+            text-align: center;
+            background: #f0f0f0;
+            color: #555;
+            padding: 13px 0;
+            border-right: 1px solid #ccc;
+        }
+        .form-group input{
+            width: 100%;
+            border: none;
+            padding: 13px;
+            outline: none;
+            font-size: 14px;
+        }
+        .username:focus-within{
+            border-color: #66afe9;
+            box-shadow: 0 0 8px rgba(102,175,233,0.8);
+        }
+        .btn-container{
+            display: flex;
+            justify-content: flex-end;
+            padding-right: 30px;
+            margin-top: 10px;
+        }
+        .btn-login{
+            background: #5bc0de;
+            color:#fff;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 5px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+        .btn-login:hover{
+            background: #31b0d5;
+        }
+        .buttons a{
+            text-decoration: none;
+            color: #fff;
+            padding: 10px 16px;
+            border-radius: 5px;
+            font-size: 13px;
+        }
+        .btn-orange {
+            background:#f0ad4e;
+        }
+        .btn-blue{
+            background: #337ab7;
+        }
+        .btn-green{
+            background: #5cb85c;
+        }
+        .buttons a:hover{
+            opacity: 0.85;
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">espace etudiant</div>
+    <div class="info">veillez renseigner le nom d'utilisateur et le mot de passe</div>
+    <div class="form-group username"><i class=fa fa-user></i><input type="text" placeholder="nom d'utilisateur"></div>
+    <div class="form-group"><i class="fa fa-lock"></i><input type="password" placeholder="mot de passe"></div>
+    <div class="btn-container"><button class="btn-login">se connecter</button></div>
+    <div class="buttons"><a href="#" class="btn-orange">mot de passe oublie?</a>
+        <a href="#" class="btn-blue">verifier autorisation?</a>
+        <a href="compte.html" class="btn-green">creer un compte</a>
+        </div>
+    </div>
+    
+</body>
+</html>
